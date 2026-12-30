@@ -106,6 +106,6 @@ The conversion pipeline is broken into four focused functions orchestrated by `m
 
 ## Troubleshooting
 
-- **`File caen't be found on <path>`**: Verify the image path is correct and accessible from your current working directory. Quotes around paths are not stripped automatically, so enter the raw path.
+- **`File can't be found on <path>`**: Verify the image path is correct and accessible from your current working directory. Quotes around paths are not stripped automatically, so enter the raw path.
 - **`Enter a valid integer as a width!`**: Ensure the width is a whole number (e.g., `80`) or leave it blank to use `100`.
 - **`AttributeError: 'Image' object has no attribute 'get_flattened_data'`**: Upgrade Pillow to `12.1` or newer (`pip install --upgrade pillow`).
