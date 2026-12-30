@@ -8,7 +8,7 @@
 ![Pillow](https://img.shields.io/badge/Pillow-12.1%2B-4B8BBE?style=for-the-badge)
 ![Interface](https://img.shields.io/badge/Interface-CLI-2EA44F?style=for-the-badge)
 
-[Features](#features) • [Installation](#installation) • [Usage](#usage) • [Architecture](#architecture) • [Troubleshooting](#troubleshooting)
+[Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Usage](#usage) • [Architecture](#architecture) • [Troubleshooting](#troubleshooting)
 
 </div>
 
@@ -26,6 +26,14 @@
 - **16-Step Luminance Ramp** — Maps 8-bit grayscale values (`0–255`) onto `" .,:;i1tfLCG08@#"` for clean contrast from light to dark.
 - **Continuous Interactive Session** — Convert multiple images back-to-back without restarting the script.
 - **Graceful Input Handling** — Catches invalid integer widths (`ValueError`) and missing file paths (`FileNotFoundError`) without crashing.
+
+---
+
+## Screenshots
+
+| Terminal Output (`assets/img1.jpg`) | Interactive Loop Prompt | Character Portrait (`assets/img4.jpg`) |
+| :---: | :---: | :---: |
+| ![ASCII Art Output 1](screenshots/img1.png) | ![ASCII Art Output 2](screenshots/img2.png) | ![ASCII Art Output 3](screenshots/img3.png) |
 
 ---
 
