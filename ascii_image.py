@@ -14,7 +14,7 @@ def main() -> bool :
         print("Enter a valid integer as a width!")
         return False
     except FileNotFoundError:
-        print(f"File caen't be found on {path}")
+        print(f"File can't be found on {path}")
         return False
     
 def imageresize(image , new_width = 100) -> Image :
