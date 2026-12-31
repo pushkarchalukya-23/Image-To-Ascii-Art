@@ -7,8 +7,9 @@
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pillow](https://img.shields.io/badge/Pillow-12.1%2B-4B8BBE?style=for-the-badge)
 ![Interface](https://img.shields.io/badge/Interface-CLI-2EA44F?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-2EA44F?style=for-the-badge)
 
-[Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Usage](#usage) • [Architecture](#architecture) • [Troubleshooting](#troubleshooting)
+[Features](#features) • [Screenshots](#screenshots) • [Installation](#installation) • [Usage](#usage) • [Architecture](#architecture) • [Troubleshooting](#troubleshooting) • [License](#license)
 
 </div>
 
@@ -44,7 +45,13 @@
 
 ## Installation
 
-1. Clone or download this repository and navigate into the project directory.
+1. Clone the repository and navigate into the project directory:
+
+```bash
+git clone https://github.com/pushkarchalukya-23/Image-To-Ascii-Art.git
+cd Image-To-Ascii-Art
+```
+
 2. Install Pillow:
 
 ```bash
@@ -55,10 +62,10 @@ pip install "pillow>=12.1"
 
 ## Usage
 
-Run the script from your terminal (replace `main.py` with your script filename):
+Run the script from your terminal:
 
 ```bash
-python main.py
+python ascii_image.py
 ```
 
 ### Interactive Prompts
@@ -109,3 +116,9 @@ The conversion pipeline is broken into four focused functions orchestrated by `m
 - **`File can't be found on <path>`**: Verify the image path is correct and accessible from your current working directory. Quotes around paths are not stripped automatically, so enter the raw path.
 - **`Enter a valid integer as a width!`**: Ensure the width is a whole number (e.g., `80`) or leave it blank to use `100`.
 - **`AttributeError: 'Image' object has no attribute 'get_flattened_data'`**: Upgrade Pillow to `12.1` or newer (`pip install --upgrade pillow`).
+
+---
+
+## License
+
+This project is licensed under the [MIT License](LICENSE).
